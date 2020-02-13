@@ -1,1 +1,0 @@
-![](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/UML/UML.pdf)
