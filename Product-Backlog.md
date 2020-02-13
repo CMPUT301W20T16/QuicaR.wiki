@@ -1,4 +1,4 @@
-| ID | Story | Estimation | Priority | Comment | Risk Level |
+| ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
 | 1 | As an unauthorized rider/driver I want to create new account | 3 | 1 | With password unshown, may be need personal /driver info storage | M |
 | 2 | unauthorized rider/driver log in | 1 | 2 |   | L |
