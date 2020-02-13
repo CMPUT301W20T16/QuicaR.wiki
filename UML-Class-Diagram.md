@@ -1,1 +1,1 @@
-![part 2 UML image](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/UML/UML-1.png)
+![](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/UML/UML1.svg)
