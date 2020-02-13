@@ -4,10 +4,5 @@
 | --- | --- | --- | --- | --- | --- |
 | [Jeremy](https://github.com/Jeremy0818) | --- | --- | --- | --- | --- |
 
-## **Part 2**
+## **Project Context**
 
-* [Product Backlog](https://github.com/CMPUT301W20T16/QuicaR/wiki/Product-Backlog)
-* [User Interface Mockups]()
-* [Storyboard Sequences]()
-* [Object-Oriented Analysis](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/UML/UML.pdf)
-* [Glossary and Information Sources]()
