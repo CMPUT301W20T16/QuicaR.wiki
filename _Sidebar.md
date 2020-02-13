@@ -8,4 +8,4 @@
 * [User Interface Mockups]()
 * [Storyboard Sequences]()
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/UML/UML.pdf)
-* [Glossary and Information Sources]()
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
