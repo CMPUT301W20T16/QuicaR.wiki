@@ -19,8 +19,10 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 * **QR-payment:** Scan the QR code and use QR-bucks to pay the bill.
 
 ## Competitive Apps
-Uber
-Lyft
-Didi Cab
+1. Uber [Android](https://play.google.com/store/apps/details?id=com.ubercab&hl=en_CA) \| [IOS](https://apps.apple.com/ca/app/uber/id368677368)
+
+2. Lyft [Android](https://play.google.com/store/apps/details?id=me.lyft.android&hl=en_CA) \| [IOS](https://apps.apple.com/ca/app/lyft/id529379082)
+
+3. Didi Cab [Android](https://play.google.com/store/apps/details?id=com.didiglobal.passenger&hl=en_CA) \| [IOS](https://apps.apple.com/us/app/didi-greater-china/id554499054)
 
 
