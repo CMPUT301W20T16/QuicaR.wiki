@@ -14,10 +14,10 @@
 | US 01.05.01 | As a rider, I want to be able to phone or email the driver who accepted a request | 2 | 11 | Help rider and driver contact each other | M |
 | US 01.08.01 | As a rider, I want to cancel a ride before the rider picks me up. | 1 | 10 | Rider should be able to cancel ride when the driver has not picked rider, so that rider could regret | M |
 | US 05.01.01 | As a rider, I want an estimate of a fair fare to offer to drivers and I should be able to offer more. | 2 | 12 |   | M |
-| 15 | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion | 4 | 8 | Build money management the system for both driver and user link to people database | H |
+| US 05.01.01 | As a driver,  I want to accept a request I agree with and accept that offered payment upon completion | 4 | 8 | Build money management the system for both driver and user link to people database | H |
 | US 05.02.01 | As a driver, I want to view the currently active request | 1 | 13 | Driver should be able to see the request before accepting  | L |
-| US 06.01.01 | As a driver, I want to be notified if my ride offer was accepted. | 1 | 14 | To help the driver to make decision  | L |
-| 18 | As a driver, I want to see requests that I already accepted while offline. | 3 | 15 | To prevent the situation of disconnected to the internet   | M |
+| US 05.03.01 | As a driver, I want to be notified if my ride offer was accepted. | 1 | 14 | To help the driver to make decision  | L |
+| US 06.01.01 | As a driver, I want to see requests that I already accepted while offline. | 3 | 15 | To prevent the situation of disconnected to the internet   | M |
 | US 01.07.01 | As a rider, I want to confirm the completion of a request and enable payment. | 2 | 9 | Make a payment to be acknowledged by rider  | M |
 | US 06.02.01 | As a rider, I want to see the current request, even if I am offline | 3 | 15 | Make sure save request locally to prevent disconnection   | M |
 | US 08.01.01 | As a rider, I wish to generate a QR-Bucks QR Code for my driver to scan to pay them. | 3 | 13 |  To be able to make payment | M |
