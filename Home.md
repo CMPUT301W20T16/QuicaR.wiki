@@ -1,4 +1,5 @@
 # **Welcome to the QuicaR wiki!**
+## **Team Members**
 
 ## **Part 2**
 
