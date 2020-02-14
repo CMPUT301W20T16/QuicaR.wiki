@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/Mockup/301%20project%20part2%20mockup%20descrip.png)
