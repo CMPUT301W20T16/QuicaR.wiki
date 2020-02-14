@@ -37,15 +37,15 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 
 5. 西柚嘀嘀司机端 [Android](https://play.google.com/store/apps/details?id=xiyoudidi.driver.app&hl=en_US) \| [IOS](https://apps.apple.com/us/app/%E8%A5%BF%E6%9F%9A%E5%8F%B8%E6%9C%BA%E7%AB%AF/id1222451084)
 
-6. Easy Taxi [Android](https://play.google.com/store/apps/details?id=br.com.easytaxi&hl=en)[IOS](https://apps.apple.com/ca/app/easy-taxi-a-cabify-app/id567264775)
+6. Easy Taxi [Android](https://play.google.com/store/apps/details?id=br.com.easytaxi&hl=en) \| [IOS](https://apps.apple.com/ca/app/easy-taxi-a-cabify-app/id567264775)
 
-7. Gett [Android](https://play.google.com/store/apps/details?id=com.gettaxi.android&hl=en)[IOS](https://apps.apple.com/ca/app/gett-the-best-black-cabs/id449655162)
+7. Gett [Android](https://play.google.com/store/apps/details?id=com.gettaxi.android&hl=en) \| [IOS](https://apps.apple.com/ca/app/gett-the-best-black-cabs/id449655162)
 
-8. Curb [Android](https://play.google.com/store/apps/details?id=com.ridecharge.android.taximagic&hl=en_CA)[IOS](https://apps.apple.com/ca/app/curb-the-taxi-app/id299226386)
+8. Curb [Android](https://play.google.com/store/apps/details?id=com.ridecharge.android.taximagic&hl=en_CA) \| [IOS](https://apps.apple.com/ca/app/curb-the-taxi-app/id299226386)
 
-9. Flywheel - The Taxi App [Android](https://play.google.com/store/apps/details?id=com.upstartmobile.Cabulous&hl=en)[IOS](https://apps.apple.com/us/app/flywheel-the-taxi-app/id584165682)
+9. Flywheel - The Taxi App [Android](https://play.google.com/store/apps/details?id=com.upstartmobile.Cabulous&hl=en) \| [IOS](https://apps.apple.com/us/app/flywheel-the-taxi-app/id584165682)
 
-10. BlaBlaCar: Carpooling and BlaBlaBus [Android](https://play.google.com/store/apps/details?id=com.comuto&hl=en_CA)[IOS](https://apps.apple.com/md/app/blablacar-carpooling-and-bus/id341329033)
+10. BlaBlaCar: Carpooling and BlaBlaBus [Android](https://play.google.com/store/apps/details?id=com.comuto&hl=en_CA) \| [IOS](https://apps.apple.com/md/app/blablacar-carpooling-and-bus/id341329033)
 
 ## License
 MIT License
