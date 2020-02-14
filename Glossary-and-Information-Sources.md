@@ -66,7 +66,7 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 ## Citations
 [Oxford Learner's Dictionaries](https://www.oxfordlearnersdictionaries.com/)
 
-[Collins Dictionary] (https://www.collinsdictionary.com/)
+[Collins Dictionary](https://www.collinsdictionary.com/)
 
 ## License
 MIT License
