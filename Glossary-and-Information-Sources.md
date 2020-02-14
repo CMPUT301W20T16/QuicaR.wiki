@@ -20,11 +20,11 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 
 * **QR-bucks:** The only payment method in this App. It is similar to an IOU but in QR-code form.
 
-* **Driver’s status:** Show the driver's information in order to indicate whether the driver accepts the rider's request.
+* **Driver’s status:** To indicate whether the driver accepts the rider's request.
 
-* **Rider’s status:** Show the rider’s pick up location, and indicates whether the rider cancels the request when the driver drives to pick up location.
+* **Rider’s status:** Show the rider’s pick up location, and indicate whether the rider cancels the request when the driver drives to pick up location.
 
-* **Get-notified:** Informed when the driver/rider status changes.
+* **Get-notified:** To inform the rider/driver when the driver/rider's status changes.
 
 * **QR-payment:** Scan the QR code and use QR-bucks to pay the bill.
 
