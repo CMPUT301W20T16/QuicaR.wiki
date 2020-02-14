@@ -1,3 +1,9 @@
+Priority:    1 = must do,    2 = should do,    3 = could do
+
+Risk Level: L = Low, M = Medium, H = High
+
+Estimated Size: 1 - 4 (story point)
+
 | ID | Story | Estimated Size | Priority | Comment/Rationale | Risk Level |
 | --- | --- | --- | --- | --- | --- |
 | US 12.01.01 | As an unauthorized rider/driver I want to create a new account | 3 | 2 | With password unshown, may need personal /driver info storage. Create a new account is the base requirement | L |
@@ -24,3 +30,4 @@
 | US 08.02.01 | As a driver I want to scan my rider's QR-Bucks to get paid! | 2 | 1 | Add new payment to the database to update profile. To be able to receive payment  | M |
 | US 1.11.01 | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. | 2 | 3 | Add new rating to database  | L |
 | US 1.10.01 | As a rider, I want to see the driver's profile and ratings. | 2 | 1 | Good way to help the rider to decide whether they cancel the request or not | L |
+
