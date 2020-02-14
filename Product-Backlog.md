@@ -30,4 +30,4 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | US 08.02.01 | As a driver I want to scan my rider's QR-Bucks to get paid! | 3 | 1 | Add new payment to the database to update profile. To be able to receive payment  | M |
 | US 1.11.01 | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. | 1 | 3 | Add new rating to database  | L |
 | US 1.10.01 | As a rider, I want to see the driver's profile and ratings. | 2 | 1 | Good way to help the rider to decide whether they cancel the request or not | L |
-
+| US 01.04.01 | As a rider, I want to cancel requests. | 2 | 1 | To be able to cancel the request before any driver accept the request | M |
