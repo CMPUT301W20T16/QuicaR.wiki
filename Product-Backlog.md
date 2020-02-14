@@ -32,3 +32,4 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | US 1.10.01 | As a rider, I want to see the driver's profile and ratings. | 2 | 1 | Good way to help the rider to decide whether they cancel the request or not | L |
 | US 01.04.01 | As a rider, I want to cancel requests. | 2 | 1 | To be able to cancel the request before any driver accept the request | M |
 | US 07.01.01 | As a rider, I want to specify a start and end geo locations on a map for a request. | 8 | 2 | to be able to find the route using google map package and preview the selected location on the map | H |
+| US 07.02.01 | As a driver, I want to view start and end geo locations on a map for a request. | 8 | 2 | to be able to know the location of the request so that the driver can decide whether or not accept the request | H |
