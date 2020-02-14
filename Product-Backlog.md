@@ -24,4 +24,3 @@
 | US 08.02.01 | As a driver I want to scan my rider's QR-Bucks to get paid! | 2 | 12 | Add new payment to the database to update profile. To be able to receive payment  | M |
 | US 1.11.01 | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. | 2 | 15 | Add new rating to database  | M |
 | US 1.10.01 | As a rider, I want to see the driver's profile and ratings. | 2 | 16 | Good way to help the rider to decide whether they cancel the request or not | M |
-| US 01.08.01| As a rider, I want to cancel a ride before the rider picks me up | 2 | 17 | the different status to cancel request  | M |
