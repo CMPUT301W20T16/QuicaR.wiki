@@ -9,6 +9,8 @@ On this page, you can find any special terminologies in the application domain, 
 
 [License](#license)
 
+[Citations](#citation)
+
 ## About the App
 If you wish to grab a cab and go anywhere, or you want to become a driver, this simple and attractive App is designed for you. In this App, drivers could search for passengers who request rides according to riders’ pick up location and destination, and riders could see drivers’ profiles and rate the drivers. In addition, our new payment method, QR code pay, is safe and convenient. Other features like notifying requests, showing status of drivers and riders would improve your experience when using this App.
 
@@ -46,6 +48,9 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 9. Flywheel - The Taxi App [Android](https://play.google.com/store/apps/details?id=com.upstartmobile.Cabulous&hl=en) \| [IOS](https://apps.apple.com/us/app/flywheel-the-taxi-app/id584165682)
 
 10. BlaBlaCar: Carpooling and BlaBlaBus [Android](https://play.google.com/store/apps/details?id=com.comuto&hl=en_CA) \| [IOS](https://apps.apple.com/md/app/blablacar-carpooling-and-bus/id341329033)
+
+## Citations
+coming soon...
 
 ## License
 MIT License
