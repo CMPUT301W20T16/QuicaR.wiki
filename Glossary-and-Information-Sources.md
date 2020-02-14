@@ -16,7 +16,7 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 
 ## Terminology
 
-* **Unauthorized rider/driver:** Users who have not registered their personal information. Users (both riders and drivers) must register their account before they can access this App.
+* **Unauthorized rider/driver:** Users who have not registered their personal information. Users (both riders and drivers) must register their accounts before they can access this App.
 
 * **QR-bucks:** The only payment method in this App. It is similar to an IOU but in QR-code form.
 
