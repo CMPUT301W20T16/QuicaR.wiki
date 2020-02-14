@@ -7,9 +7,9 @@ On this page, you can find any special terminologies in the application domain, 
 
 [Competitive Apps](#competitive-apps)
 
-[License](#license)
-
 [Citations](#citation)
+
+[License](#license)
 
 ## About the App
 If you wish to grab a cab and go anywhere, or you want to become a driver, this simple and attractive App is designed for you. In this App, drivers could search for passengers who request rides according to riders’ pick up location and destination, and riders could see drivers’ profiles and rate the drivers. In addition, our new payment method, QR code pay, is safe and convenient. Other features like notifying requests, showing status of drivers and riders would improve your experience when using this App.
