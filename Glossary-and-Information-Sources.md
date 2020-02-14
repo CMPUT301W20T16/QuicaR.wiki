@@ -64,7 +64,7 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 10. BlaBlaCar: Carpooling and BlaBlaBus [Android](https://play.google.com/store/apps/details?id=com.comuto&hl=en_CA) \| [IOS](https://apps.apple.com/md/app/blablacar-carpooling-and-bus/id341329033)
 
 ## Citations
-coming soon...
+[Oxford Dictionary](https://www.oxfordlearnersdictionaries.com/us/definition/english/offline_1?q=offline)
 
 ## License
 MIT License
