@@ -7,7 +7,7 @@ On this page, you can find any special terminologies in the application domain, 
 
 [Competitive Apps](#competitive-apps)
 
-[Citations](#citation)
+[Citations](#citations)
 
 [License](#license)
 
