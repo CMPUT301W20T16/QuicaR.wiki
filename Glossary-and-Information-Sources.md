@@ -26,7 +26,21 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 
 * **Get-notified:** To inform the rider/driver when the driver/rider's status changes.
 
-* **QR-payment:** Scan the QR code and use QR-bucks to pay the bill.
+* **QR-payment:** The act of paying this money (QR-bucks).
+
+* **Rating:** A score or measurement of how good or popular it (driver/rider) is.
+
+* **Request:** the action of asking for something formally and politely.
+
+* **User:** A person who uses this App.
+
+* **Geo-location:** The rider's start and end location.
+
+* **Contact information:** The details which can reach someone, such as email or phone number.
+
+* **Offline:** Not directly controlled by or connected to a computer or to the internet.
+
+* **Profile:** A description of somebody/something that gives useful information. 
 
 ## Competitive Apps
 1. Uber [Android](https://play.google.com/store/apps/details?id=com.ubercab&hl=en_CA) \| [IOS](https://apps.apple.com/ca/app/uber/id368677368)
