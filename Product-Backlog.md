@@ -35,4 +35,5 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | US 12.01.03 | authorized rider/driver log out | 2 | 3 | this is the base for user to start the app within his/her account | L |
 
 Total Story Point: 93
+
 Half-way point: 93 / 2 = 46.5 -> 47 (story point)
