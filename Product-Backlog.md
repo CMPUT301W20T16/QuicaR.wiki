@@ -33,3 +33,6 @@ Estimated Size: 1, 2, 3, 5, 8 (story point)
 | US 03.02.01 | As a user, I want to edit the contact information in my profile | 1 | 3 | User can edit their contact information once they changing their phone number or for new registration  | L |
 | US 1.11.01 | As a rider, I want to rate a driver for his/her service thumbs up or thumbs down. | 1 | 3 | Add new rating to database | L |
 | US 12.01.03 | authorized rider/driver log out | 2 | 3 | this is the base for user to start the app within his/her account | L |
+
+Total Story Point: 93
+Half-way point: 93 / 2 = 46.5 -> 47 (story point)
