@@ -23,4 +23,4 @@
 * [Glossary and Information Sources]()
 * [Code Documentation]()
 * [Test Cases]()
-* [Sprint Planning and Reviews]()
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W20T16/QuicaR/wiki/Sprint-Planning-and-Reviews)
