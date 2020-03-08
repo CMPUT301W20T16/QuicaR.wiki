@@ -14,10 +14,13 @@
 * [Object-Oriented Analysis](https://github.com/CMPUT301W20T16/QuicaR/wiki/UML-Class-Diagram)
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
 
-### **Part 2**
+### **Part 3**
 
 * [Product Backlog]()
 * [User Interface Mockups]()
 * [Storyboard Sequences]()
 * [Object-Oriented Analysis]()
 * [Glossary and Information Sources]()
+* [Code Documentation]()
+* [Test Cases]()
+* [Sprint Planning and Reviews]()
