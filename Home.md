@@ -16,7 +16,7 @@
 
 ### **Part 3**
 
-* [Product Backlog]()
+* [Product Backlog](https://github.com/CMPUT301W20T16/QuicaR/projects/1)
 * [User Interface Mockups]()
 * [Storyboard Sequences]()
 * [Object-Oriented Analysis]()
