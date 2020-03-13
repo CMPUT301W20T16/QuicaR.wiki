@@ -20,7 +20,7 @@
 * [User Interface Mockups]()
 * [Storyboard Sequences]()
 * [Object-Oriented Analysis]()
-* [Glossary and Information Sources]()
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
 * [Code Documentation]()
 * [Test Cases]()
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W20T16/QuicaR/wiki/Sprint-Planning-and-Reviews)
