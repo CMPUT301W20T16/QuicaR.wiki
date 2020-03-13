@@ -54,6 +54,6 @@
 
 [Weekly Report 2](https://github.com/CMPUT301W20T16/QuicaR/wiki/Weekly-Report-2)
 
-[Weekly Report 3]()
+[Weekly Report 3](https://github.com/CMPUT301W20T16/QuicaR/wiki/Weekly-Report-3)
 
 [Weekly Report 4]()
