@@ -36,21 +36,21 @@
 
 ### Sprint Meeting
 
-    Backlog prep
+>Backlog prep
 
-    Measure user stories
+>Measure user stories
 
-    Examine the team’s commitment
+>Examine the team’s commitment
 
-    Establish team member's velocity
+>Establish team member's velocity
 
-    Gauge your capacity
+>Gauge your capacity
 
-    Sprint Planning Meeting Agenda
+>Sprint Planning Meeting Agenda
 
 ## Meeting reports
 
-[Weekly Report 1]()
+[Weekly Report 1](https://github.com/CMPUT301W20T16/QuicaR/wiki/Weekly-Report-1)
 
 [Weekly Report 2]()
 
