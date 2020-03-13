@@ -12,12 +12,12 @@
 
 ### Product Owner
 * David Mushroom
-* PankKai
+* PangKai
 
 ### Development Team
 * Jeremy
 * David Mushroom
-* PankKai
+* PangKai
 * Claire
 * Ruohan
 * Zhiyuan
