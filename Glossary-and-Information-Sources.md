@@ -42,6 +42,8 @@ If you wish to grab a cab and go anywhere, or you want to become a driver, this 
 
 * **Profile:** A description of somebody/something that gives useful information. 
 
+* **unique username** Users must register their accounts using different usernames
+
 ## Competitive Apps
 1. Uber [Android](https://play.google.com/store/apps/details?id=com.ubercab&hl=en_CA) \| [IOS](https://apps.apple.com/ca/app/uber/id368677368)
 
