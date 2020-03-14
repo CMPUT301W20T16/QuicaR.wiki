@@ -10,7 +10,7 @@
 
 * [Product Backlog](https://github.com/CMPUT301W20T16/QuicaR/wiki/Product-Backlog)
 * [User Interface Mockups](https://github.com/CMPUT301W20T16/QuicaR/wiki/UI-Mockup#part-2)
-* [Storyboard Sequences](https://github.com/CMPUT301W20T16/QuicaR/wiki/Storyboard-Sequences)
+* [Storyboard Sequences](https://github.com/CMPUT301W20T16/QuicaR/wiki/Storyboard-Sequences#part-2)
 * [[ Object-Oriented Analysis | UML-Class-Diagram#part-2 ]]
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
 
@@ -18,7 +18,7 @@
 
 * [Product Backlog](https://github.com/CMPUT301W20T16/QuicaR/projects/1)
 * [User Interface Mockups](https://github.com/CMPUT301W20T16/QuicaR/wiki/UI-Mockup#part-3)
-* [Storyboard Sequences]()
+* [Storyboard Sequences](https://github.com/CMPUT301W20T16/QuicaR/wiki/Storyboard-Sequences#part-3)
 * [[ Object-Oriented Analysis | UML-Class-Diagram#part-3 ]]
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
 * [Code Documentation](https://cmput301w20t16.github.io/QuicaR/index.html)
