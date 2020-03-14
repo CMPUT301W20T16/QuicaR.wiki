@@ -14,21 +14,22 @@
 
 ## Work Distribution
 
-
-
 ### Group 1: Mushroom &amp; PangKai
-( **Pair programming** )
+    
+**Pair programming**
 
-1. Created User, Wallet, AccountInfo, BankAccount, DriverInfo classes
-  1. Constructors, getters, and setters
+- Created User, Wallet, AccountInfo, BankAccount, DriverInfo classes
+- Constructors, getters, and setters
 
-( **Individual work** )
+**Individual work**
 
 **Mushroom**
 
-1. Created UserProfile page ( **not completed** )
-2. Working on driver signed up page( **not completed** )
-3. Working on Merging with database
+- Created UserProfile page ( **not completed** )
+
+- Working on driver signed up page( **not completed** )
+
+- Working on Merging with database
 
 Problem meet:
 
@@ -45,51 +46,48 @@ Problem meet:
 1. Created QR class ( **not completed** )
 
 
-
 ###  Group 2: Yuxin &amp; Ruohan
-( **Pair programming** )
 
-1. Merged xxx and xxx
+**Pair programming**
+
+1. Merged different part of map's functionality
 
 Problem meet:
 
-1. Unable to display map fragment ( **solved** )
-2. Unable to locate device location in Map fragment ( **solved** )
-3. Unable to interact with database, i.e., cannot match rider with open request with potential driver( **not solved** )
+- Unable to display map fragment ( **solved** )
+- Unable to locate device location in Map fragment ( **solved** )
+- Unable to interact with database, i.e., cannot match rider with open request with potential driver( **not solved** )
 
-( **Individual work** )
+**Individual work**
 
-[**yliu17**]
+**Yuxin**
 
-1. Autocomplete location search
-2. Map route display
+- Autocomplete location search
+- Map route display
 
-[**ruohan2**]
+**Ruohan**
 
-1. Map page (view, side bar, bottom drag fragment)
-2. Complete offline part of rider activity (edit request, confirm request, complete request)
+- Map page (view, side bar, bottom drag fragment)
+- Complete offline part of rider activity (edit request, confirm request, complete request)
 
-( **Pair programming** )
+ ###  Group 3: Jeremy &amp; Zhiyuan
 
- [**sheeyeow**] &amp; [**zlu6**]
+**Pair programming**
 
         Nothing
 
+**Individual work**
 
+**Jeremy**
 
-( **Individual work** )
+- Update RequestDataHelper, UserDataHelper, OnGetUserDataListener, OnGetRequestDataListener classes
+- Update database parts in UML
+- Complete pop up notification functionality
+- Check user exists method (username and email)
+- Merge part of map and database
 
-[**sheeyeow**]
+**Zhiyuan**
 
-1. Update RequestDataHelper, UserDataHelper, OnGetUserDataListener, OnGetRequestDataListener classes
-2. Update database parts in UML
-3. Complete pop up notification functionality
-4. Check user exists method (username and email)
-5. Merge part of map and database
-
-[**zlu6**]
-
-1. Created Record, Location (demo and testing) class
-2. Work on Login and Register pages ( **not completed** )
-
-(Firebase Authentication: ( **problem to be solved** ) currently using unique email instead of username)
+- Created Record, Location (demo and testing) class
+- Work on Login and Register pages ( **not completed** )
+- Firebase Authentication: ( **problem to be solved** ) currently using unique email instead of username
