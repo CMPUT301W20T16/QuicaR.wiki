@@ -57,3 +57,5 @@
 [Weekly Report 3](https://github.com/CMPUT301W20T16/QuicaR/wiki/Weekly-Report-3)
 
 [Weekly Report 4](https://github.com/CMPUT301W20T16/QuicaR/wiki/Weekly-Report-4)
+
+[Weekly Report 5](https://github.com/CMPUT301W20T16/QuicaR/wiki/Weekly-Report-5)
