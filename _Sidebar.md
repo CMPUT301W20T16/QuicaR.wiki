@@ -11,3 +11,6 @@
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W20T16/QuicaR/wiki/Sprint-Planning-and-Reviews)
 * [Test Cases](https://github.com/CMPUT301W20T16/QuicaR/wiki/Test-Cases)
+* [Code Documentation](https://cmput301w20t16.github.io/QuicaR/index.html)
+* [Test Cases](https://github.com/CMPUT301W20T16/QuicaR/wiki/Test-Cases)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W20T16/QuicaR/wiki/Sprint-Planning-and-Reviews)
