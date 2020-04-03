@@ -8,3 +8,6 @@ You can access the interactive app mockup from [here](https://projects.invisiona
 
 ## Part 3
 ![](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/Mockup/mockup-part3.png)
+
+## Part 4
+![](https://github.com/CMPUT301W20T16/QuicaR/blob/master/doc/Mockup/mockup-part4.jpg)
