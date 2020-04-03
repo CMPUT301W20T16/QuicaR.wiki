@@ -1,10 +1,9 @@
-**C301T[T16]W[6]**
+# Date: March 20, 2020
 
-**Weekly Report                                                         Date: March 20, 2020**
+## Attendees: 
+**Mushroom**, **Yuxin**, **PangKai**, **Jeremy**
 
-**Attendees:** [**youwei1**], [**yliu17**], [**wenkai1**], [**sheeyeow**]
-
-**Task done last meeting:**
+## What we did
 
 1. Demo the working app on halfway check point
 2. Updated UML diagram
@@ -14,9 +13,9 @@
 6. Test cases written
 7. Javadoc created
 
-**Work redistribution:**
+## Work redistribution:
 
-**Youwei1** :
+Mushroom :
 
 1. Optimize user profile activity
   1. Provide profile pic
@@ -24,28 +23,28 @@
   3. View rating
 2. Monitor progress of user story (product backlog manager)
 
-**Yliu17** :
+Yuxin:
 
 1. Map route (issue: not able to draw a route, fail for some reason)
 2. Calculate distance of a route
 
-**Wenkai1** :
+PangKai :
 
 1. Payment process
 2. Optimize wallet activity
 3. Update storyboard and mock-up (ever week / frequently)
 
-**Zlu6** :
+Zhiyuan :
 
 1. Write test for activities
 2. Assist others
 
-**Ruohan2** :
+Ruohan :
 
 1. Optimize map activities
 2. Complete implementation of the process for a ride
 
-**Sheeyeow** :
+Jeremy :
 
 1. Optimize database
   1. Add collection to Firebase (user location, payment history)
