@@ -28,7 +28,7 @@
 ### **Part 4**
 
 * [Product Backlog](https://github.com/CMPUT301W20T16/QuicaR/projects/1)
-* [User Interface Mockups]()
+* [User Interface Mockups](https://github.com/CMPUT301W20T16/QuicaR/wiki/UI-Mockup#part-4)
 * [Storyboard Sequences]()
 * [[ Object-Oriented Analysis | UML-Class-Diagram#part-4 ]]
 * [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
