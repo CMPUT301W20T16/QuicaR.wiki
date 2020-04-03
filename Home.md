@@ -24,3 +24,14 @@
 * [Code Documentation](https://cmput301w20t16.github.io/QuicaR/index.html)
 * [Test Cases](https://github.com/CMPUT301W20T16/QuicaR/wiki/Test-Cases)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W20T16/QuicaR/wiki/Sprint-Planning-and-Reviews)
+
+### **Part 4**
+
+* [Product Backlog](https://github.com/CMPUT301W20T16/QuicaR/projects/1)
+* [User Interface Mockups]()
+* [Storyboard Sequences]()
+* [[ Object-Oriented Analysis | UML-Class-Diagram#part-4 ]]
+* [Glossary and Information Sources](https://github.com/CMPUT301W20T16/QuicaR/wiki/Glossary-and-Information-Sources)
+* [Code Documentation](https://cmput301w20t16.github.io/QuicaR/index.html)
+* [Test Cases](https://github.com/CMPUT301W20T16/QuicaR/wiki/Test-Cases)
+* [Sprint Planning and Reviews](https://github.com/CMPUT301W20T16/QuicaR/wiki/Sprint-Planning-and-Reviews)
